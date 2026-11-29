@@ -1,7 +1,7 @@
 # 👋 Hey there, I'm Mark Nelson Delavin!
 
-🎓 **Bachelor of Science in Information Technology** graduate  
-🌐 **Aspiring Network Engineer & DevOps Engineer**  
+🎓 **Bachelor of Science in Information Technology** graduate *(Cum Laude)*  
+🌐 **Network Engineer & DevOps Enthusiast** | **CCNA Certified**  
 💭 Passionate about building resilient infrastructures and optimizing system performance through automation, scalability, and secure design.
 
 I’m deeply interested in:
@@ -16,6 +16,15 @@ I’m deeply interested in:
 ---
 
 # 🧰 Tech Stack & Tools
+
+## 🌐 Networking & Security Tools
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![GNS3](https://img.shields.io/badge/GNS3-0D78C0?style=for-the-badge&logo=gnometerminal&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
 
 ## 🖥️ Languages & Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
